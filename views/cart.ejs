@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Secure E-Commerce</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>SecureShop</h1>
+                <ul id="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products">Products</a></li>
+                    <li><a href="/cart">Cart</a></li>
+                    <li><a href="/orders">Orders</a></li>
+                    <li id="auth-links">
+                        <a href="/login">Login</a>
+                        <a href="/register">Register</a>
+                    </li>
+                    <li id="admin-link" style="display: none;">
+                        <a href="/admin">Admin</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cart-section">
+            <h2>Your Cart</h2>
+            <div id="cart-items">
+                <!-- Cart items will be loaded here -->
+            </div>
+            <div id="cart-total" style="display: none;">
+                <h3>Total: $<span id="total-amount">0.00</span></h3>
+                <button id="checkout-btn" class="btn">Checkout</button>
+            </div>
+            <div id="empty-cart" style="display: none;">
+                <p>Your cart is empty. <a href="/products">Continue shopping</a></p>
+            </div>
+            <div id="loading">Loading cart...</div>
+            <div id="error" style="display: none;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 SecureShop. All rights reserved.</p>
+    </footer>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/cart.js"></script>
+</body>
+</html>
